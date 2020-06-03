@@ -27,8 +27,7 @@ Tools -> Options -> Expert Advisors:\
 > *  **Metatrader 5** \
 ![](https://raw.githubusercontent.com/SitholeWB/MT4WCFHTTPService/master/lib/images/EANavigator_mt5.jpg)
 
-5. Set parameters of MtApi Expert:
-> *  **Metatrader 4** \
+5. Set parameters of MtApi Expert: \
 ![](https://raw.githubusercontent.com/SitholeWB/MT4WCFHTTPService/master/lib/images/MtApiEAParameters.jpg)
 \
 Port defines a port of connection.\
